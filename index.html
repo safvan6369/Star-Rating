@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <link rel="favicon" href="images/favicon-32x32.png">
+  <style>
+    body{
+      margin: 150px;
+      display: flex;
+      justify-content: center;
+      background-color: rgba(0, 0, 0, 0.359);
+    }
+    div{
+      background-color: rgba(0, 0, 0, 0.697);
+      width: 500px;
+      height: 500px;
+      border-radius: 20px;
+      
+    }
+    .star{
+      margin-left: 50px;
+      height: 50px;
+      width: 50px;
+      text-align: center;
+      background-color: black;
+      border-radius: 25px;
+    }
+    .heading{
+      margin-left: 50px;
+      color: white;
+    }
+    .para{
+    margin-left: 50px;
+      color: white;
+    }
+   .button{
+    margin-left: 50px;
+    
+   }
+#btn1,
+#btn2,
+#btn3,
+#btn4,
+#btn5{
+        height: 50px;
+        width: 50px;
+        border-radius: 25px;
+        background-color: rgba(0, 0, 0, 0.412);
+        color: white;
+      }
+      .submitbtn{
+        background-color: orange;
+        width: 400px;
+        height: 50px;
+        text-align: center;
+        margin: 50px;
+        border-radius: 25px;
+        
+      }
+      .sub{
+        background-color: orange;
+        border: none;
+        font-weight: bolder;
+        color: black;
+      }
+    
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1 class="star"><img src="images\icon-star.svg" alt=""></h1>
+    <h1 class="heading">How did we do?</h1>
+    <p class="para">Please let us know how we did with your support request.All feedback help us to improve our offering</p>
+ <h1 class="button">
+  <button id="btn1" onclick="change1()">1</button>
+    <button id="btn2" onclick="change2()">2</button>
+      <button id="btn3"onclick="change3()">3</button>
+        <button id="btn4"onclick="change4()">4</button>
+          <button id="btn5"onclick="change5()">5</button>
+ </h1>
+  <h1 class="submitbtn">
+    <button class="sub">SUMBIT</button>
+  </h1>
+ 
+  
+  </div>
+  
+  
+</body>
+<script>
+  //select btn
+  var btn1=document.getElementById("btn1")
+  function change1()
+  {
+    btn1.style.backgroundColor="yellow"
+  }
+  var btn2=document.getElementById("btn2")
+  function change2()
+  {
+    btn2.style.backgroundColor="yellow"
+  }
+  var btn3=document.getElementById("btn3")
+  function change3()
+  {
+    btn3.style.backgroundColor="yellow"
+  }
+  var btn4=document.getElementById("btn4")
+  function change4()
+  {
+    btn4.style.backgroundColor="yellow"
+  }
+  var btn5=document.getElementById("btn5")
+  function change5()
+  {
+    btn5.style.backgroundColor="yellow"
+  }
+</script>
+</html>
